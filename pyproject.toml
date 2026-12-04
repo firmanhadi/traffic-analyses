@@ -76,9 +76,9 @@ dev = [
 traffic-pipeline = "trafficpipeline.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/firmanhadi21/traffic-analyses"
-Repository = "https://github.com/firmanhadi21/traffic-analyses"
-Issues = "https://github.com/firmanhadi21/traffic-analyses/issues"
+Homepage = "https://github.com/firmanhadi/traffic-analyses"
+Repository = "https://github.com/firmanhadi/traffic-analyses"
+Issues = "https://github.com/firmanhadi/traffic-analyses/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

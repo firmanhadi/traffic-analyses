@@ -19,8 +19,8 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.19211072
     description: "Processed traffic dataset (Zenodo, version used in the TRIP article)"
-repository-code: "https://github.com/firmanhadi21/traffic-analyses"
-url: "https://github.com/firmanhadi21/traffic-analyses"
+repository-code: "https://github.com/firmanhadi/traffic-analyses"
+url: "https://github.com/firmanhadi/traffic-analyses"
 keywords:
   - traffic congestion
   - spatiotemporal analysis

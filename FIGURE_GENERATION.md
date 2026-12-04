@@ -277,7 +277,7 @@ When using these figures, cite:
 ```
 Figures generated using PySAL (v2.8+), GeoPandas (v0.14+),
 and Matplotlib (v3.8+). Code available at:
-https://github.com/firmanhadi21/traffic-analyses
+https://github.com/firmanhadi/traffic-analyses
 ```
 
 ---

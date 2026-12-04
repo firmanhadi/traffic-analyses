@@ -5,7 +5,7 @@ Follow these steps to reproduce all results from the archived dataset.
 ## 1. Clone & install
 
 ```bash
-git clone https://github.com/firmanhadi21/traffic-analyses.git
+git clone https://github.com/firmanhadi/traffic-analyses.git
 cd traffic-analyses
 
 python3 -m venv venv

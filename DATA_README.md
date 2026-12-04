@@ -12,7 +12,7 @@ This dataset accompanies the paper:
 
 > Hadi, F., Wahyuddin, Y., Sabri, L. M., & Indrajit, A. (2026). An Open-Source Pipeline for Spatiotemporal Traffic Congestion Analysis: Integrating HERE API, OSMnx, and PySAL Across Indonesian Metropolitan Cities. *Computers, Environment and Urban Systems*.
 
-The analysis pipeline is available at: https://github.com/firmanhadi21/traffic-analyses
+The analysis pipeline is available at: https://github.com/firmanhadi/traffic-analyses
 
 ## Cities
 

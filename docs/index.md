@@ -1,8 +1,8 @@
 # Traffic Congestion Pipeline
 
 [![PyPI](https://img.shields.io/pypi/v/traffic-congestion-pipeline.svg)](https://pypi.org/project/traffic-congestion-pipeline/)
-[![CI](https://github.com/firmanhadi21/traffic-analyses/actions/workflows/test.yml/badge.svg)](https://github.com/firmanhadi21/traffic-analyses/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/firmanhadi21/traffic-analyses/blob/main/LICENSE)
+[![CI](https://github.com/firmanhadi/traffic-analyses/actions/workflows/test.yml/badge.svg)](https://github.com/firmanhadi/traffic-analyses/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/firmanhadi/traffic-analyses/blob/main/LICENSE)
 
 An **open-source, installable Python pipeline** for spatiotemporal traffic
 congestion analysis, integrating the HERE Traffic API, OSMnx, and PySAL.
@@ -47,4 +47,4 @@ archived on Zenodo:
 
 ## License
 
-MIT — see [LICENSE](https://github.com/firmanhadi21/traffic-analyses/blob/main/LICENSE).
+MIT — see [LICENSE](https://github.com/firmanhadi/traffic-analyses/blob/main/LICENSE).
