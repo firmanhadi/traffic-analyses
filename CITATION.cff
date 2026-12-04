@@ -12,8 +12,8 @@ authors:
     given-names: L. M.
   - family-names: Indrajit
     given-names: Agung
-version: 0.5.0
-date-released: "2026-12-03"
+version: 0.5.1
+date-released: "2026-12-04"
 license: MIT
 identifiers:
   - type: doi
