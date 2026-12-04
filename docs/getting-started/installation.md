@@ -22,7 +22,7 @@ pip install "traffic-congestion-pipeline[dev]"
 ## From Source
 
 ```bash
-git clone https://github.com/firmanhadi21/traffic-analyses.git
+git clone https://github.com/firmanhadi/traffic-analyses.git
 cd traffic-analyses
 pip install -e ".[dev]"
 ```

@@ -6,7 +6,7 @@ steps.
 ## 1. Register the city in config
 
 Add an entry to the `CITIES` dictionary in
-[`src/trafficpipeline/config.py`](https://github.com/firmanhadi21/traffic-analyses/blob/main/src/trafficpipeline/config.py):
+[`src/trafficpipeline/config.py`](https://github.com/firmanhadi/traffic-analyses/blob/main/src/trafficpipeline/config.py):
 
 ```python
 CITIES["sby"] = {

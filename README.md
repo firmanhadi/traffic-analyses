@@ -1,10 +1,10 @@
 # Traffic Congestion Pipeline
 
 [![PyPI](https://img.shields.io/pypi/v/traffic-congestion-pipeline.svg)](https://pypi.org/project/traffic-congestion-pipeline/)
-[![CI](https://github.com/firmanhadi21/traffic-analyses/actions/workflows/test.yml/badge.svg)](https://github.com/firmanhadi21/traffic-analyses/actions/workflows/test.yml)
+[![CI](https://github.com/firmanhadi/traffic-analyses/actions/workflows/test.yml/badge.svg)](https://github.com/firmanhadi/traffic-analyses/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
-[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://firmanhadi21.github.io/traffic-analyses/)
+[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://firmanhadi.github.io/traffic-analyses/)
 
 An **open-source, pure-Python pipeline** for spatiotemporal traffic congestion analysis, integrating commercial traffic flow APIs (HERE, TomTom, Google), OSMnx, and PySAL. Designed for reproducible, provider-agnostic urban analytics across Indonesian metropolitan cities (**Semarang**, **Bandung**, **Jakarta**).
 
@@ -179,7 +179,7 @@ pip install "traffic-congestion-pipeline[all]"
 ### From Source (development)
 
 ```bash
-git clone https://github.com/firmanhadi21/traffic-analyses.git
+git clone https://github.com/firmanhadi/traffic-analyses.git
 cd traffic-analyses
 pip install -e ".[dev]"
 ```
@@ -297,7 +297,7 @@ Follow these steps to reproduce the full analysis from the Zenodo dataset:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/firmanhadi21/traffic-analyses.git
+git clone https://github.com/firmanhadi/traffic-analyses.git
 cd traffic-analyses
 
 # 2. Create a virtual environment and install the package
@@ -707,7 +707,7 @@ MIT — see [LICENSE](LICENSE) for details.
 
 ## Author
 
-- **firmanhadi21** - [GitHub](https://github.com/firmanhadi21)
+- **firmanhadi** - [GitHub](https://github.com/firmanhadi)
 
 ## Acknowledgments
 

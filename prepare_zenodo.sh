@@ -57,4 +57,4 @@ echo "  Title:       Traffic Congestion Dataset: Semarang, Bandung, Jakarta (202
 echo "  Type:        Dataset"
 echo "  License:     MIT"
 echo "  Keywords:    traffic congestion, spatiotemporal, HERE API, Indonesia, GeoPackage"
-echo "  Related ID:  https://github.com/firmanhadi21/traffic-analyses (isSupplementTo)"
+echo "  Related ID:  https://github.com/firmanhadi/traffic-analyses (isSupplementTo)"

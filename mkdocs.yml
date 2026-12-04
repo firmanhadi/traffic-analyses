@@ -1,12 +1,12 @@
 site_name: Traffic Congestion Pipeline
-site_url: https://firmanhadi21.github.io/traffic-analyses/
+site_url: https://firmanhadi.github.io/traffic-analyses/
 site_description: >-
   Open-source Python pipeline for spatiotemporal traffic congestion analysis
   using HERE API, OSMnx, and PySAL.
 site_author: Firman Hadi
 
-repo_name: firmanhadi21/traffic-analyses
-repo_url: https://github.com/firmanhadi21/traffic-analyses
+repo_name: firmanhadi/traffic-analyses
+repo_url: https://github.com/firmanhadi/traffic-analyses
 
 theme:
   name: material
@@ -101,6 +101,6 @@ nav:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/firmanhadi21
+      link: https://github.com/firmanhadi
     - icon: fontawesome/brands/python
       link: https://pypi.org/project/traffic-congestion-pipeline/
